@@ -10,7 +10,7 @@
     --esmaecido: #6B7280;
 }
 
-*{
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -21,7 +21,7 @@ body {
     background-color: var(--fundo);
     color: var(--texto);
     min-height: 100vh;
-    background-image: 
+    background-image:
         radial-gradient(ellipse at 20% 20%, rgba(74, 222, 128, 0.06) 0%, transparent 60%),
         radial-gradient(ellipse at 80% 80%, rgba(22, 163, 74, 0.05) 0%, transparent 60%);
 }
@@ -33,7 +33,7 @@ body {
     backdrop-filter: blur(8px);
 }
 
-.navbar-brand{
+.navbar-brand {
     font-family: "Press Start 2P", monospace;
     font-size: 0.85rem !important;
     color: var(--verde) !important;
@@ -45,16 +45,16 @@ body {
     color: var(--esmaecido);
 }
 
+/*TÍTULO*/
 .titulo-jogo {
     font-family: "Press Start 2P", monospace;
     font-size: clamp(2rem, 8vw, 3.5rem) !important;
     color: var(--verde);
-    text-shadow: 
+    text-shadow:
         0 0 20px rgba(74, 222, 128, 0.5),
         0 0 60px rgba(74, 222, 128, 0.2);
     line-height: 1.2;
     letter-spacing: 4px;
-
 }
 
 .subtitulo {
@@ -63,8 +63,9 @@ body {
     line-height: 1.7;
 }
 
+/*CARDS*/
 .card-recorde,
-.card-instrucoes{
+.card-instrucoes {
     background: var(--fundo-card);
     border: 1px solid var(--borda);
     border-radius: 12px;
@@ -80,17 +81,18 @@ body {
 }
 
 .valor-recorde {
-    font-family: "Press StarT 2P", monospace;
+    font-family: "Press Start 2P", monospace;
     font-size: 1.8rem;
     color: var(--verde);
     line-height: 1;
 }
 
 .icone-trofeu {
-    font-family: 2rem;
+    font-size: 2rem;
     opacity: 0.8;
 }
 
+/*DIFICULDADE*/
 .label-secao {
     font-size: 0.7rem;
     text-transform: uppercase;
@@ -106,7 +108,6 @@ body {
     font-size: 0.85rem;
     padding: 10px;
     transition: all 0.2s;
-
 }
 
 .btn-check:checked + .btn-outline-dif {
@@ -143,8 +144,9 @@ body {
     transform: translateY(-2px);
 }
 
+/*INSTRUÇÕES*/
 .instrucao-item {
-    background: #0A0F0A;
+    background: #0F1A0F;
     border: 1px solid var(--borda);
     border-radius: 8px;
     padding: 8px 12px;
